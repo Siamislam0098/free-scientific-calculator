@@ -1,6 +1,6 @@
 # BingoCalc
 
-A free scientific calculator that runs in your web browser, with a textbook-style display. No install, no sign-up.
+A free scientific calculator that runs in your web browser, with a textbook-style display
 
 ![BingoCalc screenshot](screenshot.png)
 
@@ -14,13 +14,6 @@ A free scientific calculator that runs in your web browser, with a textbook-styl
 - **Extras:** 40 scientific constants, 40 unit conversions, memory and variables
 - **Comfort:** fits your screen, zoom control, keyboard support
 
-## How to use
-
-1. Download this repository (**Code > Download ZIP**) and unzip it.
-2. Open `index.html` in a modern browser.
-
-It works offline. Without internet, it uses your system fonts.
-
 ## Shortcuts
 
 | Key | Action |
@@ -32,25 +25,6 @@ It works offline. Without internet, it uses your system fonts.
 | `Esc` | Clear |
 | Arrow keys | Move the cursor, view history |
 | `Alt` + mouse wheel | Zoom in and out |
-
-## Project structure
-
-```
-index.html     page layout
-css/style.css  design
-js/engine.js   maths
-js/app.js      keys, screen, menus, zoom
-```
-
-## Known limits
-
-- Some exact answers are shown as decimals.
-- Statistics, matrix and equation data are entered in forms.
-- Results have not been fully checked against a physical calculator. **Check important answers, especially for exams.**
-
-## Report a bug
-
-Open an issue and include the keys you pressed, the result you got and the result you expected.
 
 ## Disclaimer
 
