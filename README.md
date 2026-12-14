@@ -1,6 +1,6 @@
 # BingoCalc
 
-A free scientific calculator that runs in your web browser, with a textbook-style display
+A free scientific calculator (inspired from Casio fx-991ES PLUS) that runs in your web browser, with a textbook-style display
 
 ![BingoCalc screenshot](screenshot.png)
 
